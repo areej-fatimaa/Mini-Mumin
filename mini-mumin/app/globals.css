@@ -1,0 +1,135 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Add Urdu font support */
+@font-face {
+  font-family: 'Noto Nastaliq Urdu';
+  src: url('/fonts/NotoNastaliqUrdu-VariableFont_wght.ttf') format('truetype');
+}
+
+.urdu-text {
+  font-family: 'Noto Nastaliq Urdu', serif;
+  line-height: 2.5;
+  direction: rtl;
+  text-align: right;
+  font-size: 1.5rem;
+  unicode-bidi: bidi-override;
+}
+
+.rtl-text {
+  direction: rtl;
+  text-align: right;
+}
+
+
+:root {
+  --primary: theme(colors.indigo.600);
+  --background: theme(colors.white);
+  --text: theme(colors.gray.800);
+  --contrast: theme(colors.white);
+  --highlight: theme(colors.indigo.500);
+}
+
+[data-theme="dark"] {
+  --primary: theme(colors.indigo.400);
+  --background: #1f1f1f;
+  --text: theme(colors.gray.100);
+  --contrast: theme(colors.gray.900);
+  --highlight: theme(colors.indigo.500);
+}
+
+[data-theme="sepia"] {
+  --primary: theme(colors.amber.700);
+  --background: theme(colors.amber.50);
+  --text: theme(colors.amber.900);
+  --contrast: theme(colors.white);
+  --highlight: theme(colors.amber.600);
+}
+
+[data-theme="solarized-light"] {
+  --primary: theme(colors.teal.600);
+  --background: #fdf6e3;
+  --text: #657b83;
+  --contrast: #eee8d5;
+  --highlight: theme(colors.teal.500);
+}
+
+[data-theme="solarized-dark"] {
+  --primary: theme(colors.teal.400);
+  --background: #002b36;
+  --text: #839496;
+  --contrast: #073642;
+  --highlight: theme(colors.teal.500);
+}
+
+[data-theme="high-contrast"] {
+  --primary: theme(colors.yellow.500);
+  --background: #000000;
+  --text: #ffffff;
+  --contrast: #ffffff;
+  --highlight: theme(colors.yellow.400);
+}
+
+[data-theme="pastel"] {
+  --primary: theme(colors.pink.400);
+  --background: #f8f0f8;
+  --text: theme(colors.gray.700);
+  --contrast: theme(colors.white);
+  --highlight: theme(colors.pink.300);
+}
+
+[data-theme="blue"] {
+  --primary: theme(colors.blue.500);
+  --background: #e3f2fd;
+  --text: theme(colors.blue.900);
+  --contrast: theme(colors.white);
+  --highlight: theme(colors.blue.400);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: var(--primary);
+  border-radius: 10px;
+  border: 2px solid var(--background);
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--primary) var(--background);
+}
+
+html {
+  @apply bg-background text-text;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.celebration-popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.8);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-size: 2rem;
+  animation: fadeIn 1s ease-in-out;
+  z-index: 9999;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+

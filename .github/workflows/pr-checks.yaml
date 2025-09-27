@@ -1,0 +1,26 @@
+name: PR Checks
+
+on:
+  pull_request:
+    branches:
+      - main  # Adjust based on your target branch
+
+jobs:
+  test-and-build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install dependencies
+        run: npm ci
+        working-directory: mini-mumin
+
+      - name: Run Jest tests
+        run: dir
+        working-directory: mini-mumin
+
+      - name: Run linter
+        run: npm run lint
+        working-directory: mini-mumin

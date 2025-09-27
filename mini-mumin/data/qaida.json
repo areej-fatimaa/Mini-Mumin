@@ -1,0 +1,1086 @@
+[
+  {
+    "id": 1,
+    "letter": "ا",
+    "pronunciation": "Alif",
+    "variations": [
+      {
+        "form": "أَ",
+        "diacritic": "zabar",
+        "pronunciation": "A",
+        "example_word": "أَب",
+        "example_pronunciation": "Ab",
+        "meaning": "Father"
+      },
+      {
+        "form": "إِ",
+        "diacritic": "zer",
+        "pronunciation": "I",
+        "example_word": "إِبرة",
+        "example_pronunciation": "Ibra",
+        "meaning": "Needle"
+      },
+      {
+        "form": "أُ",
+        "diacritic": "pesh",
+        "pronunciation": "U",
+        "example_word": "أُم",
+        "example_pronunciation": "Umm",
+        "meaning": "Mother"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "letter": "ب",
+    "pronunciation": "Ba",
+    "variations": [
+      {
+        "form": "بَ",
+        "diacritic": "zabar",
+        "pronunciation": "Ba",
+        "example_word": "بَاب",
+        "example_pronunciation": "Bab",
+        "meaning": "Door"
+      },
+      {
+        "form": "بِ",
+        "diacritic": "zer",
+        "pronunciation": "Bi",
+        "example_word": "بِنْت",
+        "example_pronunciation": "Bint",
+        "meaning": "Girl"
+      },
+      {
+        "form": "بُ",
+        "diacritic": "pesh",
+        "pronunciation": "Bu",
+        "example_word": "بُرْتقال",
+        "example_pronunciation": "Burtuqal",
+        "meaning": "Orange"
+      },
+      {
+        "form": "بْ",
+        "diacritic": "sukoon",
+        "pronunciation": "B",
+        "example_word": "كَبْش",
+        "example_pronunciation": "Kabsh",
+        "meaning": "Ram"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "letter": "ت",
+    "pronunciation": "Ta",
+    "variations": [
+      {
+        "form": "تَ",
+        "diacritic": "zabar",
+        "pronunciation": "Ta",
+        "example_word": "تُف",
+        "example_pronunciation": "Tuf",
+        "meaning": "Apple"
+      },
+      {
+        "form": "تِ",
+        "diacritic": "zer",
+        "pronunciation": "Ti",
+        "example_word": "تِمر",
+        "example_pronunciation": "Timr",
+        "meaning": "Date"
+      },
+      {
+        "form": "تُ",
+        "diacritic": "pesh",
+        "pronunciation": "Tu",
+        "example_word": "تُراب",
+        "example_pronunciation": "Turab",
+        "meaning": "Dust"
+      },
+      {
+        "form": "تْ",
+        "diacritic": "sukoon",
+        "pronunciation": "T",
+        "example_word": "مِفْتَاح",
+        "example_pronunciation": "Miftah",
+        "meaning": "Key"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "letter": "ث",
+    "pronunciation": "Tha",
+    "variations": [
+      {
+        "form": "ثَ",
+        "diacritic": "zabar",
+        "pronunciation": "Tha",
+        "example_word": "ثَعلب",
+        "example_pronunciation": "Thalab",
+        "meaning": "Fox"
+      },
+      {
+        "form": "ثِ",
+        "diacritic": "zer",
+        "pronunciation": "Thi",
+        "example_word": "ثِقاب",
+        "example_pronunciation": "Thiqab",
+        "meaning": "Matches"
+      },
+      {
+        "form": "ثُ",
+        "diacritic": "pesh",
+        "pronunciation": "Thu",
+        "example_word": "ثُوم",
+        "example_pronunciation": "Thoom",
+        "meaning": "Garlic"
+      },
+      {
+        "form": "ثْ",
+        "diacritic": "sukoon",
+        "pronunciation": "Th",
+        "example_word": "مَثْل",
+        "example_pronunciation": "Mathl",
+        "meaning": "Example"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "letter": "ج",
+    "pronunciation": "Jeem",
+    "variations": [
+      {
+        "form": "جَ",
+        "diacritic": "zabar",
+        "pronunciation": "Ja",
+        "example_word": "جَمل",
+        "example_pronunciation": "Jamal",
+        "meaning": "Camel"
+      },
+      {
+        "form": "جِ",
+        "diacritic": "zer",
+        "pronunciation": "Ji",
+        "example_word": "جِسر",
+        "example_pronunciation": "Jisr",
+        "meaning": "Bridge"
+      },
+      {
+        "form": "جُ",
+        "diacritic": "pesh",
+        "pronunciation": "Ju",
+        "example_word": "جُزر",
+        "example_pronunciation": "Juzur",
+        "meaning": "Islands"
+      },
+      {
+        "form": "جْ",
+        "diacritic": "sukoon",
+        "pronunciation": "J",
+        "example_word": "مَجْلس",
+        "example_pronunciation": "Majlis",
+        "meaning": "Council"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "letter": "ح",
+    "pronunciation": "Ha",
+    "variations": [
+      {
+        "form": "حَ",
+        "diacritic": "zabar",
+        "pronunciation": "Ha",
+        "example_word": "حَجر",
+        "example_pronunciation": "Hajar",
+        "meaning": "Stone"
+      },
+      {
+        "form": "حِ",
+        "diacritic": "zer",
+        "pronunciation": "Hi",
+        "example_word": "حِبر",
+        "example_pronunciation": "Hibr",
+        "meaning": "Ink"
+      },
+      {
+        "form": "حُ",
+        "diacritic": "pesh",
+        "pronunciation": "Hu",
+        "example_word": "حُلم",
+        "example_pronunciation": "Hulm",
+        "meaning": "Dream"
+      },
+      {
+        "form": "حْ",
+        "diacritic": "sukoon",
+        "pronunciation": "H",
+        "example_word": "مِحْبرة",
+        "example_pronunciation": "Mihbara",
+        "meaning": "Inkpot"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "letter": "خ",
+    "pronunciation": "Kha",
+    "variations": [
+      {
+        "form": "خَ",
+        "diacritic": "zabar",
+        "pronunciation": "Kha",
+        "example_word": "خَبز",
+        "example_pronunciation": "Khubz",
+        "meaning": "Bread"
+      },
+      {
+        "form": "خِ",
+        "diacritic": "zer",
+        "pronunciation": "Khi",
+        "example_word": "خِيار",
+        "example_pronunciation": "Khiyar",
+        "meaning": "Cucumber"
+      },
+      {
+        "form": "خُ",
+        "diacritic": "pesh",
+        "pronunciation": "Khu",
+        "example_word": "خُضرة",
+        "example_pronunciation": "Khudra",
+        "meaning": "Vegetable"
+      },
+      {
+        "form": "خْ",
+        "diacritic": "sukoon",
+        "pronunciation": "Kh",
+        "example_word": "مِخْيط",
+        "example_pronunciation": "Mikhayt",
+        "meaning": "Needle"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "letter": "د",
+    "pronunciation": "Dal",
+    "variations": [
+      {
+        "form": "دَ",
+        "diacritic": "zabar",
+        "pronunciation": "Da",
+        "example_word": "دَجاج",
+        "example_pronunciation": "Dajaj",
+        "meaning": "Chicken"
+      },
+      {
+        "form": "دِ",
+        "diacritic": "zer",
+        "pronunciation": "Di",
+        "example_word": "دِيك",
+        "example_pronunciation": "Deek",
+        "meaning": "Rooster"
+      },
+      {
+        "form": "دُ",
+        "diacritic": "pesh",
+        "pronunciation": "Du",
+        "example_word": "دُب",
+        "example_pronunciation": "Dub",
+        "meaning": "Bear"
+      },
+      {
+        "form": "دْ",
+        "diacritic": "sukoon",
+        "pronunciation": "D",
+        "example_word": "مِدْفق",
+        "example_pronunciation": "Midfaq",
+        "meaning": "Cannon"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "letter": "ذ",
+    "pronunciation": "Dhal",
+    "variations": [
+      {
+        "form": "ذَ",
+        "diacritic": "zabar",
+        "pronunciation": "Dha",
+        "example_word": "ذَهب",
+        "example_pronunciation": "Dhahab",
+        "meaning": "Gold"
+      },
+      {
+        "form": "ذِ",
+        "diacritic": "zer",
+        "pronunciation": "Dhi",
+        "example_word": "ذِئب",
+        "example_pronunciation": "Dhi’b",
+        "meaning": "Wolf"
+      },
+      {
+        "form": "ذُ",
+        "diacritic": "pesh",
+        "pronunciation": "Dhu",
+        "example_word": "ذُرة",
+        "example_pronunciation": "Dhura",
+        "meaning": "Corn"
+      },
+      {
+        "form": "ذْ",
+        "diacritic": "sukoon",
+        "pronunciation": "Dh",
+        "example_word": "مُذْهِب",
+        "example_pronunciation": "Mudhhib",
+        "meaning": "Gilder"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "letter": "ر",
+    "pronunciation": "Ra",
+    "variations": [
+      {
+        "form": "رَ",
+        "diacritic": "zabar",
+        "pronunciation": "Ra",
+        "example_word": "رَجل",
+        "example_pronunciation": "Rajul",
+        "meaning": "Man"
+      },
+      {
+        "form": "رِ",
+        "diacritic": "zer",
+        "pronunciation": "Ri",
+        "example_word": "رِيشة",
+        "example_pronunciation": "Risha",
+        "meaning": "Feather"
+      },
+      {
+        "form": "رُ",
+        "diacritic": "pesh",
+        "pronunciation": "Ru",
+        "example_word": "رُمح",
+        "example_pronunciation": "Rumh",
+        "meaning": "Spear"
+      },
+      {
+        "form": "رْ",
+        "diacritic": "sukoon",
+        "pronunciation": "R",
+        "example_word": "مِرْآة",
+        "example_pronunciation": "Mir’a",
+        "meaning": "Mirror"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "letter": "ز",
+    "pronunciation": "Zay",
+    "variations": [
+      {
+        "form": "زَ",
+        "diacritic": "zabar",
+        "pronunciation": "Za",
+        "example_word": "زَهرة",
+        "example_pronunciation": "Zahra",
+        "meaning": "Flower"
+      },
+      {
+        "form": "زِ",
+        "diacritic": "zer",
+        "pronunciation": "Zi",
+        "example_word": "زِينة",
+        "example_pronunciation": "Zina",
+        "meaning": "Decoration"
+      },
+      {
+        "form": "زُ",
+        "diacritic": "pesh",
+        "pronunciation": "Zu",
+        "example_word": "زُجاج",
+        "example_pronunciation": "Zujaj",
+        "meaning": "Glass"
+      },
+      {
+        "form": "زْ",
+        "diacritic": "sukoon",
+        "pronunciation": "Z",
+        "example_word": "مِزْمار",
+        "example_pronunciation": "Mizmar",
+        "meaning": "Flute"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "letter": "س",
+    "pronunciation": "Seen",
+    "variations": [
+      {
+        "form": "سَ",
+        "diacritic": "zabar",
+        "pronunciation": "Sa",
+        "example_word": "سَمك",
+        "example_pronunciation": "Samak",
+        "meaning": "Fish"
+      },
+      {
+        "form": "سِ",
+        "diacritic": "zer",
+        "pronunciation": "Si",
+        "example_word": "سِراج",
+        "example_pronunciation": "Siraj",
+        "meaning": "Lamp"
+      },
+      {
+        "form": "سُ",
+        "diacritic": "pesh",
+        "pronunciation": "Su",
+        "example_word": "سُكر",
+        "example_pronunciation": "Sukkar",
+        "meaning": "Sugar"
+      },
+      {
+        "form": "سْ",
+        "diacritic": "sukoon",
+        "pronunciation": "S",
+        "example_word": "مِسْطَرة",
+        "example_pronunciation": "Mistara",
+        "meaning": "Ruler"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "letter": "ش",
+    "pronunciation": "Sheen",
+    "variations": [
+      {
+        "form": "شَ",
+        "diacritic": "zabar",
+        "pronunciation": "Sha",
+        "example_word": "شَمس",
+        "example_pronunciation": "Shams",
+        "meaning": "Sun"
+      },
+      {
+        "form": "شِ",
+        "diacritic": "zer",
+        "pronunciation": "Shi",
+        "example_word": "شِوكة",
+        "example_pronunciation": "Shawkah",
+        "meaning": "Fork"
+      },
+      {
+        "form": "شُ",
+        "diacritic": "pesh",
+        "pronunciation": "Shu",
+        "example_word": "شُعلة",
+        "example_pronunciation": "Shu’la",
+        "meaning": "Flame"
+      },
+      {
+        "form": "شْ",
+        "diacritic": "sukoon",
+        "pronunciation": "Sh",
+        "example_word": "مِشْط",
+        "example_pronunciation": "Misht",
+        "meaning": "Comb"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "letter": "ص",
+    "pronunciation": "Sad",
+    "variations": [
+      {
+        "form": "صَ",
+        "diacritic": "zabar",
+        "pronunciation": "Sa",
+        "example_word": "صَندوق",
+        "example_pronunciation": "Sandooq",
+        "meaning": "Box"
+      },
+      {
+        "form": "صِ",
+        "diacritic": "zer",
+        "pronunciation": "Si",
+        "example_word": "صِفر",
+        "example_pronunciation": "Sifr",
+        "meaning": "Zero"
+      },
+      {
+        "form": "صُ",
+        "diacritic": "pesh",
+        "pronunciation": "Su",
+        "example_word": "صُورة",
+        "example_pronunciation": "Soora",
+        "meaning": "Picture"
+      },
+      {
+        "form": "صْ",
+        "diacritic": "sukoon",
+        "pronunciation": "S",
+        "example_word": "مِصْر",
+        "example_pronunciation": "Misr",
+        "meaning": "Egypt"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "letter": "ض",
+    "pronunciation": "Dad",
+    "variations": [
+      {
+        "form": "ضَ",
+        "diacritic": "zabar",
+        "pronunciation": "Da",
+        "example_word": "ضَفدع",
+        "example_pronunciation": "Dafda’",
+        "meaning": "Frog"
+      },
+      {
+        "form": "ضِ",
+        "diacritic": "zer",
+        "pronunciation": "Di",
+        "example_word": "ضِلع",
+        "example_pronunciation": "Dil’",
+        "meaning": "Rib"
+      },
+      {
+        "form": "ضُ",
+        "diacritic": "pesh",
+        "pronunciation": "Du",
+        "example_word": "ضُباب",
+        "example_pronunciation": "Dabab",
+        "meaning": "Fog"
+      },
+      {
+        "form": "ضْ",
+        "diacritic": "sukoon",
+        "pronunciation": "D",
+        "example_word": "مِضْرب",
+        "example_pronunciation": "Midrab",
+        "meaning": "Racket"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "letter": "ط",
+    "pronunciation": "Ta",
+    "variations": [
+      {
+        "form": "طَ",
+        "diacritic": "zabar",
+        "pronunciation": "Ta",
+        "example_word": "طَائرة",
+        "example_pronunciation": "Ta’ira",
+        "meaning": "Airplane"
+      },
+      {
+        "form": "طِ",
+        "diacritic": "zer",
+        "pronunciation": "Ti",
+        "example_word": "طِفل",
+        "example_pronunciation": "Tifl",
+        "meaning": "Child"
+      },
+      {
+        "form": "طُ",
+        "diacritic": "pesh",
+        "pronunciation": "Tu",
+        "example_word": "طُنبور",
+        "example_pronunciation": "Tunboor",
+        "meaning": "Tambourine"
+      },
+      {
+        "form": "طْ",
+        "diacritic": "sukoon",
+        "pronunciation": "T",
+        "example_word": "مِطْرقة",
+        "example_pronunciation": "Mitraqa",
+        "meaning": "Hammer"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "letter": "ظ",
+    "pronunciation": "Dha",
+    "variations": [
+      {
+        "form": "ظَ",
+        "diacritic": "zabar",
+        "pronunciation": "Dha",
+        "example_word": "ظَهر",
+        "example_pronunciation": "Dhahr",
+        "meaning": "Back"
+      },
+      {
+        "form": "ظِ",
+        "diacritic": "zer",
+        "pronunciation": "Dhi",
+        "example_word": "ظِل",
+        "example_pronunciation": "Dhil",
+        "meaning": "Shadow"
+      },
+      {
+        "form": "ظُ",
+        "diacritic": "pesh",
+        "pronunciation": "Dhu",
+        "example_word": "ظُفر",
+        "example_pronunciation": "Dhufr",
+        "meaning": "Nail"
+      },
+      {
+        "form": "ظْ",
+        "diacritic": "sukoon",
+        "pronunciation": "Dh",
+        "example_word": "مِظْلة",
+        "example_pronunciation": "Mithalla",
+        "meaning": "Umbrella"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "letter": "ع",
+    "pronunciation": "Ayn",
+    "variations": [
+      {
+        "form": "عَ",
+        "diacritic": "zabar",
+        "pronunciation": "A",
+        "example_word": "عَين",
+        "example_pronunciation": "Ayn",
+        "meaning": "Eye"
+      },
+      {
+        "form": "عِ",
+        "diacritic": "zer",
+        "pronunciation": "I",
+        "example_word": "عِطر",
+        "example_pronunciation": "Itr",
+        "meaning": "Perfume"
+      },
+      {
+        "form": "عُ",
+        "diacritic": "pesh",
+        "pronunciation": "U",
+        "example_word": "عُود",
+        "example_pronunciation": "Oud",
+        "meaning": "Lute"
+      },
+      {
+        "form": "عْ",
+        "diacritic": "sukoon",
+        "pronunciation": "‘",
+        "example_word": "مَعْرفة",
+        "example_pronunciation": "Ma’rifa",
+        "meaning": "Knowledge"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "letter": "غ",
+    "pronunciation": "Ghayn",
+    "variations": [
+      {
+        "form": "غَ",
+        "diacritic": "zabar",
+        "pronunciation": "Gha",
+        "example_word": "غَيمة",
+        "example_pronunciation": "Ghayma",
+        "meaning": "Cloud"
+      },
+      {
+        "form": "غِ",
+        "diacritic": "zer",
+        "pronunciation": "Ghi",
+        "example_word": "غِربال",
+        "example_pronunciation": "Ghirbal",
+        "meaning": "Sieve"
+      },
+      {
+        "form": "غُ",
+        "diacritic": "pesh",
+        "pronunciation": "Ghu",
+        "example_word": "غُراب",
+        "example_pronunciation": "Ghurab",
+        "meaning": "Crow"
+      },
+      {
+        "form": "غْ",
+        "diacritic": "sukoon",
+        "pronunciation": "Gh",
+        "example_word": "مُغْني",
+        "example_pronunciation": "Mughni",
+        "meaning": "Singer"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "letter": "ف",
+    "pronunciation": "Fa",
+    "variations": [
+      {
+        "form": "فَ",
+        "diacritic": "zabar",
+        "pronunciation": "Fa",
+        "example_word": "فيل",
+        "example_pronunciation": "Feel",
+        "meaning": "Elephant"
+      },
+      {
+        "form": "فِ",
+        "diacritic": "zer",
+        "pronunciation": "Fi",
+        "example_word": "فِكرة",
+        "example_pronunciation": "Fikra",
+        "meaning": "Idea"
+      },
+      {
+        "form": "فُ",
+        "diacritic": "pesh",
+        "pronunciation": "Fu",
+        "example_word": "فُستان",
+        "example_pronunciation": "Fustan",
+        "meaning": "Dress"
+      },
+      {
+        "form": "فْ",
+        "diacritic": "sukoon",
+        "pronunciation": "F",
+        "example_word": "مِفْك",
+        "example_pronunciation": "Mifk",
+        "meaning": "Screwdriver"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "letter": "ق",
+    "pronunciation": "Qaf",
+    "variations": [
+      {
+        "form": "قَ",
+        "diacritic": "zabar",
+        "pronunciation": "Qa",
+        "example_word": "قمر",
+        "example_pronunciation": "Qamar",
+        "meaning": "Moon"
+      },
+      {
+        "form": "قِ",
+        "diacritic": "zer",
+        "pronunciation": "Qi",
+        "example_word": "قِطة",
+        "example_pronunciation": "Qitta",
+        "meaning": "Cat"
+      },
+      {
+        "form": "قُ",
+        "diacritic": "pesh",
+        "pronunciation": "Qu",
+        "example_word": "قُبعة",
+        "example_pronunciation": "Qubba’a",
+        "meaning": "Hat"
+      },
+      {
+        "form": "قْ",
+        "diacritic": "sukoon",
+        "pronunciation": "Q",
+        "example_word": "مِقْص",
+        "example_pronunciation": "Miqs",
+        "meaning": "Scissors"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "letter": "ك",
+    "pronunciation": "Kaf",
+    "variations": [
+      {
+        "form": "كَ",
+        "diacritic": "zabar",
+        "pronunciation": "Ka",
+        "example_word": "كتاب",
+        "example_pronunciation": "Kitab",
+        "meaning": "Book"
+      },
+      {
+        "form": "كِ",
+        "diacritic": "zer",
+        "pronunciation": "Ki",
+        "example_word": "كِلب",
+        "example_pronunciation": "Kalb",
+        "meaning": "Dog"
+      },
+      {
+        "form": "كُ",
+        "diacritic": "pesh",
+        "pronunciation": "Ku",
+        "example_word": "كُرسي",
+        "example_pronunciation": "Kursi",
+        "meaning": "Chair"
+      },
+      {
+        "form": "كْ",
+        "diacritic": "sukoon",
+        "pronunciation": "K",
+        "example_word": "مِكْواة",
+        "example_pronunciation": "Mikwah",
+        "meaning": "Iron"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "letter": "ل",
+    "pronunciation": "Lam",
+    "variations": [
+      {
+        "form": "لَ",
+        "diacritic": "zabar",
+        "pronunciation": "La",
+        "example_word": "ليمون",
+        "example_pronunciation": "Laymoon",
+        "meaning": "Lemon"
+      },
+      {
+        "form": "لِ",
+        "diacritic": "zer",
+        "pronunciation": "Li",
+        "example_word": "لِسان",
+        "example_pronunciation": "Lisan",
+        "meaning": "Tongue"
+      },
+      {
+        "form": "لُ",
+        "diacritic": "pesh",
+        "pronunciation": "Lu",
+        "example_word": "لُعبة",
+        "example_pronunciation": "Lu’ba",
+        "meaning": "Toy"
+      },
+      {
+        "form": "لْ",
+        "diacritic": "sukoon",
+        "pronunciation": "L",
+        "example_word": "مِلْعقة",
+        "example_pronunciation": "Mil’aqa",
+        "meaning": "Spoon"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "letter": "م",
+    "pronunciation": "Meem",
+    "variations": [
+      {
+        "form": "مَ",
+        "diacritic": "zabar",
+        "pronunciation": "Ma",
+        "example_word": "موز",
+        "example_pronunciation": "Mawz",
+        "meaning": "Banana"
+      },
+      {
+        "form": "مِ",
+        "diacritic": "zer",
+        "pronunciation": "Mi",
+        "example_word": "مِلْح",
+        "example_pronunciation": "Milh",
+        "meaning": "Salt"
+      },
+      {
+        "form": "مُ",
+        "diacritic": "pesh",
+        "pronunciation": "Mu",
+        "example_word": "مُعلم",
+        "example_pronunciation": "Mu’allim",
+        "meaning": "Teacher"
+      },
+      {
+        "form": "مْ",
+        "diacritic": "sukoon",
+        "pronunciation": "M",
+        "example_word": "مِمْحاة",
+        "example_pronunciation": "Mimhaa",
+        "meaning": "Eraser"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "letter": "ن",
+    "pronunciation": "Noon",
+    "variations": [
+      {
+        "form": "نَ",
+        "diacritic": "zabar",
+        "pronunciation": "Na",
+        "example_word": "نحلة",
+        "example_pronunciation": "Nahlah",
+        "meaning": "Bee"
+      },
+      {
+        "form": "نِ",
+        "diacritic": "zer",
+        "pronunciation": "Ni",
+        "example_word": "نِجمة",
+        "example_pronunciation": "Najma",
+        "meaning": "Star"
+      },
+      {
+        "form": "نُ",
+        "diacritic": "pesh",
+        "pronunciation": "Nu",
+        "example_word": "نُور",
+        "example_pronunciation": "Noor",
+        "meaning": "Light"
+      },
+      {
+        "form": "نْ",
+        "diacritic": "sukoon",
+        "pronunciation": "N",
+        "example_word": "مِنْشار",
+        "example_pronunciation": "Minshar",
+        "meaning": "Saw"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "letter": "ه",
+    "pronunciation": "Ha",
+    "variations": [
+      {
+        "form": "هَ",
+        "diacritic": "zabar",
+        "pronunciation": "Ha",
+        "example_word": "هدية",
+        "example_pronunciation": "Hadiya",
+        "meaning": "Gift"
+      },
+      {
+        "form": "هِ",
+        "diacritic": "zer",
+        "pronunciation": "Hi",
+        "example_word": "هِلال",
+        "example_pronunciation": "Hilal",
+        "meaning": "Crescent"
+      },
+      {
+        "form": "هُ",
+        "diacritic": "pesh",
+        "pronunciation": "Hu",
+        "example_word": "هُدهد",
+        "example_pronunciation": "Hudhud",
+        "meaning": "Hoopoe"
+      },
+      {
+        "form": "هْ",
+        "diacritic": "sukoon",
+        "pronunciation": "H",
+        "example_word": "مِهْرجان",
+        "example_pronunciation": "Mihrjan",
+        "meaning": "Festival"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "letter": "و",
+    "pronunciation": "Waw",
+    "variations": [
+      {
+        "form": "وَ",
+        "diacritic": "zabar",
+        "pronunciation": "Wa",
+        "example_word": "وردة",
+        "example_pronunciation": "Warda",
+        "meaning": "Rose"
+      },
+      {
+        "form": "وِ",
+        "diacritic": "zer",
+        "pronunciation": "Wi",
+        "example_word": "وِسادة",
+        "example_pronunciation": "Wisada",
+        "meaning": "Pillow"
+      },
+      {
+        "form": "وُ",
+        "diacritic": "pesh",
+        "pronunciation": "Wu",
+        "example_word": "وُعول",
+        "example_pronunciation": "Wu’ool",
+        "meaning": "Ibex"
+      },
+      {
+        "form": "وْ",
+        "diacritic": "sukoon",
+        "pronunciation": "W",
+        "example_word": "مَوْز",
+        "example_pronunciation": "Mawz",
+        "meaning": "Banana"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "letter": "ي",
+    "pronunciation": "Ya",
+    "variations": [
+      {
+        "form": "يَ",
+        "diacritic": "zabar",
+        "pronunciation": "Ya",
+        "example_word": "يد",
+        "example_pronunciation": "Yad",
+        "meaning": "Hand"
+      },
+      {
+        "form": "يِ",
+        "diacritic": "zer",
+        "pronunciation": "Yi",
+        "example_word": "يِراع",
+        "example_pronunciation": "Yira’",
+        "meaning": "Pen"
+      },
+      {
+        "form": "يُ",
+        "diacritic": "pesh",
+        "pronunciation": "Yu",
+        "example_word": "يُسر",
+        "example_pronunciation": "Yusr",
+        "meaning": "Ease"
+      },
+      {
+        "form": "يْ",
+        "diacritic": "sukoon",
+        "pronunciation": "Y",
+        "example_word": "مَيْدان",
+        "example_pronunciation": "Maydan",
+        "meaning": "Square"
+      }
+    ]
+  }
+]

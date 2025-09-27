@@ -1,0 +1,291 @@
+.card {
+    background: white;
+    border-radius: 15px;
+    padding: 2rem;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 100%;
+    max-width: 600px;
+}
+
+.letter {
+    font-size: 5rem;
+    color: #e74c3c;
+    margin-bottom: 1rem;
+}
+
+.example {
+    font-size: 3.5rem;
+    color: #3498db;
+    margin-bottom: 1rem;
+}
+
+.diacritic {
+    font-size: 1.5rem;
+    color: #2ecc71;
+    margin-bottom: 0.5rem;
+}
+
+.pronunciation {
+    font-size: 1.5rem;
+    color: #7f8c8d;
+    margin-bottom: 1rem;
+}
+
+.exampleWord {
+    font-size: 1.8rem;
+    color: #2c3e50;
+    margin-bottom: 1rem;
+}
+
+.variationTabs {
+    display: flex;
+    gap: 0.5rem;
+    justify-content: center;
+    margin-bottom: 1rem;
+}
+
+.variationButton {
+    background-color: #ecf0f1;
+    border: none;
+    padding: 0.5rem 1rem;
+    font-size: 1.2rem;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.variationButton.active {
+    background-color: #3498db;
+    color: white;
+}
+
+.variationButton:hover:not(.active) {
+    background-color: #bdc3c7;
+}
+
+.playButton {
+    background-color: #2ecc71;
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    font-size: 1.2rem;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 0.5rem;
+}
+
+.playButton:hover {
+    background-color: #27ae60;
+}
+
+.completeButton {
+    background-color: #f1c40f;
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    font-size: 1.2rem;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 0.5rem;
+}
+
+.completeButton:disabled {
+    background-color: #bdc3c7;
+    cursor: not-allowed;
+}
+
+.navigation {
+    margin-top: 2rem;
+    display: flex;
+    gap: 1rem;
+}
+
+.navButton {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    font-size: 1.2rem;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.navButton:disabled {
+    background-color: #bdc3c7;
+    cursor: not-allowed;
+}
+
+.navButton:hover:not(:disabled) {
+    background-color: #2980b9;
+}
+
+.progress {
+    font-size: 1.2rem;
+    color: #2c3e50;
+    margin-top: 1rem;
+}
+
+.testButton {
+    background-color: #f1c40f;
+    color: white;
+    border: none;
+    padding: 1rem 2rem;
+    font-size: 1.2rem;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 0.5rem;
+    width: 100%;
+}
+
+.testButton:hover {
+    background-color: #e1b12c;
+}
+
+.question {
+    font-size: 1.5rem;
+    color: #2c3e50;
+    margin-bottom: 1rem;
+}
+
+.word {
+    font-size: 1.8rem;
+    color: #3498db;
+    margin-bottom: 1rem;
+}
+
+.options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+}
+
+.optionButton {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 1rem;
+    font-size: 2rem;
+    border-radius: 10px;
+    cursor: pointer;
+    width: 80px;
+}
+
+.optionButton:hover {
+    background-color: #2980b9;
+}
+
+.spell {
+    text-align: left;
+}
+
+.answer {
+    font-size: 2rem;
+    color: #e74c3c;
+    margin-bottom: 1rem;
+    min-height: 2.5rem;
+}
+
+.submitButton {
+    background-color: #2ecc71;
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    font-size: 1.2rem;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 0.5rem;
+}
+
+.submitButton:disabled {
+    background-color: #bdc3c7;
+    cursor: not-allowed;
+}
+
+.clearButton {
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    font-size: 1.2rem;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 0.5rem;
+}
+
+.feedback {
+    font-size: 1.2rem;
+    color: #2ecc71;
+    margin-top: 1rem;
+}
+
+.feedback:empty {
+    display: none;
+}
+
+.score {
+    font-size: 1.2rem;
+    color: #2c3e50;
+    margin-top: 1rem;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+.selectedLetters {
+    font-size: 1.5rem;
+    margin: 10px 0;
+    min-height: 30px;
+    color: #333;
+}
+
+.options {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.optionButton {
+    background: #e0e0e0;
+    color: #333;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1.2rem;
+}
+
+.optionButton:hover {
+    background: #d0d0d0;
+}
+
+.optionButton:disabled {
+    background: #f0f0f0;
+    color: #999;
+    cursor: not-allowed;
+}
+
+.submitButton {
+    background: #28a745;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.submitButton:hover {
+    background: #218838;
+}
+
+.submitButton:disabled {
+    background: #cccccc;
+    cursor: not-allowed;
+}

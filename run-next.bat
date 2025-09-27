@@ -1,0 +1,1 @@
+powershell.exe -Command "Start-Process powershell -ArgumentList 'cd chatbot-API; ./venv/Scripts/activate; python app.py'"

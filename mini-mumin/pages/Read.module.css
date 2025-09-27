@@ -1,0 +1,23 @@
+.surahList {
+    transition: transform 0.3s ease-in-out, opacity 0.3s ease-in-out;
+    width: 25%;
+    min-width: 250px; /* Prevents it from becoming too small */
+    max-width: 350px; /* Ensures it doesn't take too much space */
+    max-height: 100vh;
+    overflow-y: auto;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0; /* Prevents it from shrinking */
+}
+
+.show {
+    transform: translateX(0);
+    opacity: 1;
+}
+
+.hide {
+    transform: translateX(-100%);
+    opacity: 0;
+    width: 0;
+}

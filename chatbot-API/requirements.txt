@@ -1,0 +1,6 @@
+flask
+gTTS
+flask_cors
+fastapi
+uvicorn
+pydub

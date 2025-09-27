@@ -1,0 +1,42 @@
+.container {
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.title {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.list {
+    list-style-type: none;
+    padding: 0;
+}
+
+.listItem {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+.surahId {
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.surahName {
+    flex-grow: 1;
+}
+
+.surahArabic {
+    font-style: italic;
+}
+
+.loading {
+    text-align: center;
+    font-size: 18px;
+}
